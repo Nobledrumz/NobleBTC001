@@ -1,0 +1,224 @@
+/* Core UI */
+:root {
+  --ring: 0 0% 100%;
+}
+
+.nav-link { @apply text-slate-700 hover:text-slate-900 transition; }
+.btn { @apply inline-flex items-center justify-center px-4 py-2 rounded-2xl border border-slate-200 shadow-sm hover:shadow transition; }
+.btn-primary { @apply bg-[#0033cc] text-white border-[#0033cc] hover:brightness-110; }
+.btn-ghost { @apply bg-white text-slate-900 hover:bg-slate-100; }
+.input { @apply w-full px-3 py-2 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-[#0033cc]/40; }
+.textarea { @apply w-full px-3 py-2 rounded-xl border border-slate-300 bg-white focus:outline-none focus:ring-2 focus:ring-[#0033cc]/40; }
+.label { @apply block text-sm font-medium text-slate-700 mb-1; }
+.link { @apply text-[#0033cc] hover:text-[#0033cc] underline underline-offset-4; }
+
+.section-title { @apply text-2xl md:text-3xl font-extrabold; }
+.section-text { @apply mt-3 text-slate-600; }
+
+.stat-card { @apply p-4 rounded-2xl border border-slate-200 bg-white shadow-sm; }
+.stat-label { @apply text-xs text-slate-500; }
+.stat-value { @apply block font-semibold text-slate-800; }
+
+.shot { @apply w-full h-28 object-cover rounded-xl border border-slate-200; }
+
+/* Dialog simplified styling */
+.modal { @apply p-4; }
+.modal::backdrop { background: rgba(0,0,0,.2); }
+.modal-box { @apply max-w-2xl w-full rounded-3xl border border-slate-200 bg-white p-6; }
+
+.copy-trading-steps {
+  background: #f8fbff;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.logo-container {
+  margin-bottom: 20px;
+}
+
+.logo-container img {
+  max-width: 180px; /* Adjust size of your logo */
+  height: auto;
+}
+
+.copy-trading-steps h2 {
+  font-size: 28px;
+  color: #004aad; /* NobleBTC Blue */
+  margin-bottom: 30px;
+}
+
+.steps-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.step {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+.step:hover {
+  transform: translateY(-5px);
+}
+
+.step .icon {
+  font-size: 36px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.step h3 {
+  color: #004aad;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.step p {
+  font-size: 14px;
+  color: #333;
+}
+
+.cta {
+  margin-top: 30px;
+}
+
+.cta a {
+  background: #004aad;
+  color: #fff;
+  padding: 14px 28px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.cta a:hover {
+  background: #003080;
+}
+.btn5 {
+  background-color: #004aad;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn5:hover {
+  background-color: #002d6d;
+}
+/* ===============================
+   Mobile Responsive Adjustments
+   =============================== */
+
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #ffffff;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ===== Header & Navbar ===== */
+header {
+  background-color: #004aad; /* NobleBTC Blue */
+  color:blue;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #ffd700; /* Gold hover */
+}
+
+/* ===== Mobile Menu (Hamburger) ===== */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #004aad;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  background-color: #004aad;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #002d6d;
+}
+
+/* ===== Cards (for performance, services, etc.) ===== */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* ===== Footer ===== */
+footer {
+  background: #004aad;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+

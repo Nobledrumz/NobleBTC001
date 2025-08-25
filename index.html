@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NobleBTC — Forex Account Management & Copy Trading</title>
+  <meta name="description" content="NobleBTC offers professional forex account management and high-quality copy trading signals. View verified performance, risk policy, and contact options.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Tailwind via CDN (for quick start). For production, consider self-hosting or a build step. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <!-- Chart.js for simple performance chart -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body class="font-[Inter] bg-slate-50 text-slate-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/70 border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <img src="assets/logo.png" alt="NobleBTC Logo" class="w-9 h-9 rounded-md ring-1 ring-slate-200 object-cover">
+        <span class="font-extrabold text-xl tracking-tight">NobleBTC</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#performance" class="nav-link">Performance</a>
+        <a href="#copy" class="nav-link">Copy Trading</a>
+        <a href="#risk" class="nav-link">Risk & Policy</a>
+        <a href="#contact" class="btn btn-primary">Contact</a>
+      </nav>
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl border border-slate-200 hover:bg-slate-100 transition">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="md:hidden hidden border-t border-slate-200 bg-white">
+      <div class="px-4 py-3 grid gap-2 text-sm">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#performance" class="nav-link">Performance</a>
+        <a href="#copy" class="nav-link">Copy Trading</a>
+        <a href="#risk" class="nav-link">Risk & Policy</a>
+        <a href="#contact" class="btn btn-primary text-center">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            Forex Account Management & Copy Trading—<span class="text-blue-600">NobleBTC</span>
+          </h1>
+          <p class="mt-4 text-slate-600 text-lg">
+            Transparent performance. Disciplined risk. Clear communication. Join our copy-trading channel or request managed account service.
+          </p>
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a id="copy-link" href="https://t.me/09027210879" target="_blank" class="btn btn-primary">Join Copy Trading</a>
+            <a href="#contact" class="btn btn-ghost">Request Account Management</a>
+          </div>
+          <ul class="mt-6 space-y-2 text-slate-600 text-sm">
+            <li class="flex items-center gap-2"><i data-lucide="check-circle-2"></i> Realistic monthly targets and DD limits</li>
+            <li class="flex items-center gap-2"><i data-lucide="check-circle-2"></i> Verified trade history snapshots</li>
+            <li class="flex items-center gap-2"><i data-lucide="check-circle-2"></i> WhatsApp & Email support</li>
+          </ul>
+        </div>
+        <div class="relative">
+          <div class="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm">
+            <canvas id="equityChart" height="220"></canvas>
+          </div>
+          <!--<p class="text-xs text-slate-500 mt-2">*Sample equity curve for demo. Replace with your real results.</p>-->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="section-title">About NobleBTC</h2>
+          <p class="section-text">
+            NobleBTC is a professional forex brand focused on consistent risk-adjusted returns. We specialize in Bitcoin(BTCUSD), and major pairs AUDUSD and USDJPY using a rules-based approach backed by market structure and candlestick confirmations.
+          </p>
+          <div class="mt-6 grid sm:grid-cols-2 gap-4">
+            <div class="stat-card">
+              <span class="stat-label">Strategy</span>
+              <span class="stat-value">Pure Price Action + R:R 1:2+</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Timeframes</span>
+              <span class="stat-value">M15–D1</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Risk per Trade</span>
+              <span class="stat-value">&le; 5%</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Max DD</span>
+              <span class="stat-value">90% (policy)</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-base font-semibold text-slate-800">Previous Works (Snapshots)</h3>
+          <div class="mt-4 grid grid-cols-2 sm:grid-cols-3 gap-3" id="gallery">
+            <!-- Replace these placeholders with your images in /assets -->
+            <img src="assets/sample1.jpg" class="shot" alt="Trade snapshot 1">
+            <img src="assets/sample2.jpg" class="shot" alt="Trade snapshot 2">
+            <img src="assets/sample3.jpg" class="shot" alt="Trade snapshot 3">
+            <img src="assets/sample4.jpg" class="shot" alt="Trade snapshot 4">
+            <img src="assets/sample5.jpg" class="shot" alt="Trade snapshot 5">
+            <img src="assets/sample6.jpg" class="shot" alt="Trade snapshot 6">
+          </div> 
+          <!--<p class="text-xs text-slate-500 mt-2">Upload your verified statements or charts as JPG/PNG into <code>/assets</code> and rename these files.</p>-->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Performance -->
+  <!--<section id="performance" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title">Performance Overview</h2>
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead class="text-left text-slate-500">
+              <tr>
+                <th class="py-3">Month</th>
+                <th>Return</th>
+                <th>Max DD</th>
+                <th>Win Rate</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody id="perfRows" class="divide-y divide-slate-100">
+              <!-- Populated by JS from /js/performance.json -->
+          <!---  </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-slate-500 mt-3">*Replace demo data in <code>js/performance.json</code> with your real stats. Consider linking Myfxbook, FXBlue, or MQL5.</p>
+      </div>
+    </div>
+  </section>-->
+  <!--<a href="https://www.myfxbook.com/members/YOURUSERNAME/YOURACCOUNT" 
+   target="_blank" 
+   class="btn5">
+   🔗 View My Verified Myfxbook Performance
+</a>-->
+
+
+  <!-- Copy Trading -->
+  <section id="copy" class="py-16 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title">Copy Trading</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <h3 class="font-semibold text-slate-800">How it Works</h3>
+          <ol class="mt-3 list-decimal list-inside text-slate-600 text-sm space-y-2">
+            <!-- 📌 NobleBTC Copy Trading Steps Section -->
+<section class="copy-trading-steps">
+  
+  <!-- Logo 
+  <div class="logo-container">
+    <img src="sample1.jpg" alt="NobleBTC Logo">
+  </div>-->
+  
+  <h2>📈 Steps</h2>
+  
+  <div class="steps-container">
+    
+    <div class="step">
+      <span class="icon">📝</span>
+      <h3>Step 1: Create an Exness Account</h3>
+      <p>Sign up on <a href="https://one.exnesstrack.org/a/d0ylrqwiun?source=app&platform=mobile&pid=mobile_share" target="_blank">Exness</a> and complete verification (KYC).</p>
+    </div>
+    
+    <div class="step">
+      <span class="icon">💳</span>
+      <h3>Step 2: Fund Your Account</h3>
+      <p>Deposit your preferred investment amount into your Exness trading account.</p>
+    </div>
+    
+    <div class="step">
+      <span class="icon">📲</span>
+      <h3>Step 3: Download Copy Trading App</h3>
+      <p>Install the <b>Exness Copy Trading App</b> from Google Play or App Store.</p>
+    </div>
+    
+    <div class="step">
+      <span class="icon">🔍</span>
+      <h3>Step 4: Search for NobleBTC001</h3>
+      <p>Inside the app, search for <b>NobleBTC001</b> in the strategies section.</p>
+    </div>
+    
+    <div class="step">
+      <span class="icon">✅</span>
+      <h3>Step 5: Start Copying</h3>
+      <p>Choose how much capital to allocate and start copying trades automatically.</p>
+    </div>
+    
+    <div class="step">
+      <span class="icon">💰</span>
+      <h3>Step 6: Monitor & Withdraw Anytime</h3>
+      <p>You can pause, adjust funds, or withdraw profits anytime via Exness.</p>
+    </div>
+    
+  </div>
+
+  <div class="cta">
+    <a href="https://social-trading.exness.com/strategy/110540170/a/d0ylrqwiun?sharer=trader" target="_blank">👉 Start Copying</a>
+  </div>
+</section>
+
+         <!-- <a id="copy-link-2" href="https://t.me/09027210879" target="_blank" class="btn btn-primary mt-5 w-full text-center">Go to Signal Channel</a>
+          <p class="text-xs text-slate-500 mt-2">Replace the link above in <code>index.html</code> (search for <em>copy-link</em>).</p>-->
+        </div>
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+          <h3 class="font-semibold text-slate-800">Account Management</h3>
+          <ul class="mt-3 text-slate-600 text-sm space-y-2">
+            <li><strong>Capital:</strong> $500 minimum</li>
+            <li><strong>Profit Split:</strong> 70% monthly on net profits</li>
+            <li><strong>Risk:</strong> Max drawdown clause</li>
+            <li><strong>Communication:</strong> Weekly updates + monthly summary</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost mt-5 w-full text-center">Request Onboarding</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Risk & Policy -->
+  <section id="risk" class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title">Risk Disclosure & Policy</h2>
+      <div class="prose prose-slate max-w-none">
+        <p class="text-slate-600">
+<div>
+<h1>📌 Risk Disclaimer</h1>
+
+<p>Trading forex/financial markets carries risk. You can make profits, but you can also lose part or all of your investment (this is sometimes called an “account blown”).
+I do not guarantee profits or protection against losses. What I guarantee is that I will apply my knowledge, skills, and risk management strategies to manage your account responsibly.
+By choosing to invest, you accept that:</p>
+
+<p>1.Past results don’t guarantee future performance.</p>
+
+<p>2.There is a real possibility of losing your entire capital.</p>
+<p>3.I cannot be held responsible for losses caused by normal market risks.</p>
+
+<p>4.If you want, you can set a maximum loss limit (for example: stop trading if the account loses 30%).<br> If not, you accept full risk, including the possibility of total loss.
+By proceeding, you confirm you understand these risks and accept them.</p>
+</div>
+      
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="section-title">Contact NobleBTC</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <form id="contactForm" class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm" action="https://formspree.io/f/xrblwjda" method="POST">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="label">Name</label>
+              <input class="input" name="name" required placeholder="Your full name">
+            </div>
+            <div>
+              <label class="label">Email</label>
+              <input class="input" type="email" name="email" required placeholder="you@example.com">
+            </div>
+          </div>
+          <div class="mt-4">
+            <label class="label">WhatsApp (optional)</label>
+            <input class="input" name="whatsapp" placeholder="+234 812 345 6789">
+          </div>
+          <div class="mt-4">
+            <label class="label">Message</label>
+            <textarea class="textarea" name="message" rows="4" required placeholder="Tell us what you need…"></textarea>
+          </div>
+          <button class="btn btn-primary mt-6 w-full" type="submit">Send Message</button>
+          <!--<p class="text-xs text-slate-500 mt-2">Replace the <code>action</code> URL with your Formspree endpoint or backend.</p>-->
+        </form>
+        <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm space-y-4">
+          <div class="flex items-center gap-3"><i data-lucide="mail"></i><a href="mailto:noblebtc573@gmail.com" class="link">noblebtc573@gmail.com</a></div>
+          <div class="flex items-center gap-3"><i data-lucide="phone"></i><a href="tel:+2348012345678" class="link">09027210879</a></div>
+          <div class="flex items-center gap-3"><i data-lucide="message-circle"></i><a href="https://wa.me/2349027210879" target="_blank" class="link">WhatsApp Chat</a></div>
+          <div class="flex items-center gap-3"><i data-lucide="link"></i><a id="signalLinkText" href="https://t.me/+UYy8nNkpRD5jNjE0" target="_blank" class="link">Signal Channel</a></div>
+          <div class="flex items-center gap-3"><i data-lucide="shield-alert"></i><span class="text-sm text-slate-600">Registered brand: NobleBTC. All rights reserved.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-slate-200 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-slate-600">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-3">
+        <p>© <span id="year"></span> NobleBTC — Forex Services</p>
+        <div class="flex items-center gap-4">
+          <a href="#terms" class="link">Terms</a>
+          <a href="#privacy" class="link">Privacy</a>
+          <a href="#risk" class="link">Risk</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modals for Terms & Privacy -->
+  <dialog id="terms" class="modal">
+    <div class="modal-box">
+      <h3 class="font-semibold text-slate-800 text-lg">Terms of Service</h3>
+      <p class="text-sm text-slate-600 mt-2">
+        By using NobleBTC services, you agree to our policies, profit-sharing arrangement (if applicable), and acknowledge the risks of trading.
+      </p>
+      <form method="dialog"><button class="btn btn-ghost mt-4">Close</button></form>
+    </div>
+  </dialog>
+
+  <dialog id="privacy" class="modal">
+    <div class="modal-box">
+      <h3 class="font-semibold text-slate-800 text-lg">Privacy Policy</h3>
+      <p class="text-sm text-slate-600 mt-2">
+        We collect only necessary contact details to communicate with you. We do not sell your data. You may request deletion at any time.
+      </p>
+      <form method="dialog"><button class="btn btn-ghost mt-4">Close</button></form>
+    </div>
+  </dialog>
+
+  <script src="js/app.js"></script>
+  <script src="js/performance.js"></script>
+</body>
+</html>
+ 
